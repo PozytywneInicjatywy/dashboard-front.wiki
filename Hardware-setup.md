@@ -14,6 +14,7 @@ At the bottom of the file, you have to add the following lines and change the va
 network={
     ssid="ssidOfYourAP"
     psk="passwordOfYourAP"
+    scan_ssid=1
 }
 ```
 
